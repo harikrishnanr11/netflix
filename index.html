@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Netflix</title>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="netflix.css">
+</head>
+
+<body>
+
+    <div class="container-fluid outerdiv">
+        <nav class="navbar bg-transparent ">
+            <div class="container-fluid d-flex align-items-center">
+                <img src="img/Netflix-logo.png" alt="Netflix">
+                <form class="d-flex align-items-center" role="search">
+                    <div class="language-picker me-2">
+                        <span class="material-symbols-outlined lang-icon">translate</span>
+                        <select class="language-select">
+                            <option selected>English</option>
+                            <option value="1">हिन्दी</option>
+                        </select>
+                    </div>
+                    <button type="button" class="btnc btn-danger">Sign In</button>
+                </form>
+            </div>
+        </nav>
+        <main class="text-center text-white">
+            <h1 class="mx-auto">Unlimited movies, TV shows, and more.</h1>
+            <h4 class="fw-semibold fs-5">Starts at ₹149. Cancel at any time.</h3>
+                <p class="text-wrap">Ready to watch? Enter your email to create or restart your membership.</p>
+                <form class="w-70 mx-auto text-center" role="search">
+                    <input class=" me-3 inp-text" type="search" placeholder="Email address" aria-label="Search">
+                    <button class="btn-custom" type="submit">Get Started <span id="spn">></span></button>
+        </main>
+    </div>
+    <div class="container-fluid sec1-outer">
+        <div class="section1 container-fluid">
+            <h3>Trending Now</h3>
+            <button type="button" class="scroll-btn left-btn" data-target="row1">‹</button>
+            <button type="button" class="scroll-btn right-btn" data-target="row1">›</button>
+            <div id="row1" class="movie-row">
+                <div class="poster" style="background-image:url('img/fall4me.jpg')"></div>
+                <div class="poster" style="background-image:url('img/greatindianshow.jpg')"></div>
+                <div class="poster" style="background-image:url('img/kingdom.jpg')"></div>
+                <div class="poster" style="background-image:url('img/maa.jpg')"></div>
+                <div class="poster" style="background-image:url('img/mareesan.jpg')"></div>
+                <div class="poster" style="background-image:url('img/metro.jpg')"></div>
+                <div class="poster" style="background-image:url('img/raid2.jpg')"></div>
+                <div class="poster" style="background-image:url('img/squidgame.jpg')"></div>
+                <div class="poster" style="background-image:url('img/tehran.jpg')"></div>
+                <div class="poster" style="background-image:url('img/wednesday.jpg')"></div>
+            </div>
+        </div>
+    </div>
+    <div class="container-fluid px-5 my-5 section2">
+        <h4 class="section2-heading">More reasons to join</h4>
+
+        <div class="row gx-3 gy-3 justify-content-center">
+            <div class="col-12 col-md-6 col-lg-3 d-flex">
+                <div class="sec2-div flex-fill">
+                    <h5>Enjoy on your TV</h5>
+                    <p>Watch on smart TVs, PlayStation, Xbox, Chromecast, Apple TV, Blu-ray players, and more.</p>
+                    <img src="img/tvdiv.png" alt="tv">
+                </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-3 d-flex">
+                <div class="sec2-div flex-fill">
+                    <h5>Download your shows</h5>
+                    <p>Save your favourites easily and always have something to watch offline.</p>
+                    <img src="img/downdiv.png" alt="tv">
+                </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-3 d-flex">
+                <div class="sec2-div flex-fill">
+                    <h5>Watch everywhere</h5>
+                    <p>Stream unlimited movies and TV shows on your phone, tablet, laptop, and TV.</p>
+                    <img src="img/telescope.png" alt="tv">
+                </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-3 d-flex">
+                <div class="sec2-div flex-fill">
+                    <h5>Create profiles for kids</h5>
+                    <p>Send kids on adventures with their favourite characters in a space made just for them.</p>
+                    <img src="img/chatdiv.png" alt="tv">
+                </div>
+            </div>
+        </div>
+    </div>
+    <section class="faq-section">
+        <div class="container-fluid faq-container">
+            <h4>Frequently Asked Questions</h4>
+
+            <div class="faq-item">
+                <button type="button" class="faq-question" onclick="toggleFAQ(this)">
+                    What is Netflix?
+                </button>
+                <div class="faq-answer">
+                    <p>Netflix is a streaming service that offers a wide variety of award-winning TV shows, movies,
+                        anime, documentaries, and more on thousands of internet-connected devices.<br><br>You can watch
+                        as much as you want, whenever you want without a single commercial – all for one low monthly
+                        price. There's always something new to discover and new TV shows and movies are added every
+                        week!</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button type="button" class="faq-question" onclick="toggleFAQ(this)">
+                    How much does Netflix cost?
+                </button>
+                <div class="faq-answer">
+                    <p>Watch Netflix on your smartphone, tablet, Smart TV, laptop, or streaming device, all for one
+                        fixed monthly fee. Plans range from ₹149 to ₹649 a month. No extra costs, no contracts.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button type="button" class="faq-question" onclick="toggleFAQ(this)">
+                    Where can I watch?
+                </button>
+                <div class="faq-answer">
+                    <p>Watch anywhere, anytime. Sign in with your Netflix account to watch instantly on the web at
+                        netflix.com from your personal computer or on any internet-connected device that offers the
+                        Netflix app, including smart TVs, smartphones, tablets, streaming media players and game
+                        consoles.<br><br>You can also download your favorite shows with the iOS, Android, or Windows 10
+                        app. Use downloads to watch while you're on the go and without an internet connection. Take
+                        Netflix with you anywhere.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button type="button" class="faq-question" onclick="toggleFAQ(this)">
+                    How do I cancel?
+                </button>
+                <div class="faq-answer">
+                    <p>Netflix is flexible. There are no annoying contracts and no commitments. You can easily cancel
+                        your account online in two clicks. There are no cancellation fees – start or stop your account
+                        anytime.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button type="button" class="faq-question" onclick="toggleFAQ(this)">
+                    What can I watch on Netflix?
+                </button>
+                <div class="faq-answer">
+                    <p>Netflix has an extensive library of feature films, documentaries, TV shows, anime, award-winning
+                        Netflix originals, and more. Watch as much as you want, anytime you want.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button type="button" class="faq-question" onclick="toggleFAQ(this)">
+                    Is Netflix good for kids?
+                </button>
+                <div class="faq-answer">
+                    <p>The Netflix Kids experience is included in your membership to give parents control while kids
+                        enjoy family-friendly TV shows and movies in their own space. Kids profiles come with
+                        PIN-protected parental controls to prevent them from accessing inappropriate content.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container-fluid section4 text-center text-white">
+        <p class="text-wrap">Ready to watch? Enter your email to create or restart your membership.</p>
+        <form class="w-70 mx-auto text-center" role="search">
+            <input class=" me-3 inp-text-sec4" type="search" placeholder="Email address" aria-label="Search">
+            <button class="btn-custom-sec4" type="submit">Get Started <span id="spn">></span></button>
+    </div>
+    <footer class="container section-footer text-white py-4">
+        <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 gx-3 gy-0">
+            <div class="col">
+                <div class="footer-div">
+                    <a href="#">FAQ</a>
+                    <a href="#">Help Centre</a>
+                    <a href="#">Account</a>
+                    <a href="#">Media Centre</a>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="footer-div">
+                    <a href="#">Investor Relations</a>
+                    <a href="#">Jobs</a>
+                    <a href="#">Ways to Watch</a>
+                    <a href="#">Terms of Use</a>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="footer-div">
+                    <a href="#">Privacy</a>
+                    <a href="#">Cookie Preferences</a>
+                    <a href="#">Corporate Information</a>
+                    <a href="#">Contact Us</a>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="footer-div">
+                    <a href="#">Speed Test</a>
+                    <a href="#">Legal Notices</a>
+                    <a href="#">Only on Netflix</a>
+                </div>
+            </div>
+        </div>
+        <div class="mt-4 language-picker me-2">
+                        <span class="material-symbols-outlined lang-icon">translate</span>
+                        <select class="language-select">
+                            <option selected>English</option>
+                            <option value="1">हिन्दी</option>
+                        </select>
+                    </div>
+        <p class="mt-4">Netflix India</p>
+        <br>
+
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script>
+
+        (function () {
+            const buttons = document.querySelectorAll('.scroll-btn');
+
+            buttons.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const targetId = btn.dataset.target;
+                    const row = document.getElementById(targetId);
+                    if (!row) return console.warn('No row found with id:', targetId);
+                    const amount = Math.round(row.clientWidth * 0.8);
+                    if (btn.classList.contains('right-btn')) {
+                        row.scrollBy({ left: amount, behavior: 'smooth' });
+                    } else {
+                        row.scrollBy({ left: -amount, behavior: 'smooth' });
+                    }
+                });
+            });
+
+            function updateArrows() {
+                document.querySelectorAll('.movie-row').forEach(row => {
+                    const id = row.id;
+                    if (!id) return;
+                    const left = document.querySelector(`.scroll-btn.left-btn[data-target="${id}"]`);
+                    const right = document.querySelector(`.scroll-btn.right-btn[data-target="${id}"]`);
+                    if (row.scrollWidth > row.clientWidth + 5) {
+                        if (left) left.style.display = 'flex';
+                        if (right) right.style.display = 'flex';
+                    } else {
+                        if (left) left.style.display = 'none';
+                        if (right) right.style.display = 'none';
+                    }
+                });
+            }
+
+            function toggleFAQ(button) {
+                const answer = button.nextElementSibling;
+                const isOpen = answer.classList.contains('show');
+
+                // Close all other FAQs
+                document.querySelectorAll('.faq-answer').forEach(item => {
+                    item.classList.remove('show');
+                });
+                document.querySelectorAll('.faq-question').forEach(item => {
+                    item.classList.remove('active');
+                });
+
+                // Toggle current FAQ
+                if (!isOpen) {
+                    answer.classList.add('show');
+                    button.classList.add('active');
+                }
+            }
+
+            window.addEventListener('load', updateArrows);
+            window.addEventListener('resize', updateArrows);
+
+            // Make toggleFAQ globally available
+            window.toggleFAQ = toggleFAQ;
+        })();
+
+
+    </script>
+</body>
+
+</html>
